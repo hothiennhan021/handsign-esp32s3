@@ -1,0 +1,52 @@
+﻿track,key,char,group,text_vi,text_en,file_vi,file_en,nguon_vi
+1,A,A,letter,a,ay,/01/001_A.mp3,/02/001_A.mp3,file_mau_hn_bang_chu_cai
+2,B,B,letter,bê,bee,/01/002_B.mp3,/02/002_B.mp3,file_mau_hn_bang_chu_cai
+3,C,C,letter,xê,see,/01/003_C.mp3,/02/003_C.mp3,file_mau_hn_bang_chu_cai
+4,D,D,letter,dê,dee,/01/004_D.mp3,/02/004_D.mp3,file_mau_hn_bang_chu_cai
+5,E,E,letter,e,ee,/01/005_E.mp3,/02/005_E.mp3,file_mau_hn_bang_chu_cai
+6,F,F,letter,ép,ef,/01/006_F.mp3,/02/006_F.mp3,do_nhom_thay
+7,G,G,letter,giê,jee,/01/007_G.mp3,/02/007_G.mp3,file_mau_hn_bang_chu_cai
+8,H,H,letter,hát,aitch,/01/008_H.mp3,/02/008_H.mp3,file_mau_hn_bang_chu_cai
+9,I,I,letter,i,eye,/01/009_I.mp3,/02/009_I.mp3,file_mau_hn_bang_chu_cai
+10,K,K,letter,ca,kay,/01/010_K.mp3,/02/010_K.mp3,file_mau_hn_bang_chu_cai
+11,L,L,letter,e lờ,el,/01/011_L.mp3,/02/011_L.mp3,file_mau_hn_bang_chu_cai
+12,M,M,letter,em mờ,em,/01/012_M.mp3,/02/012_M.mp3,file_mau_hn_bang_chu_cai
+13,N,N,letter,en nờ,en,/01/013_N.mp3,/02/013_N.mp3,file_mau_hn_bang_chu_cai
+14,O,O,letter,o,oh,/01/014_O.mp3,/02/014_O.mp3,file_mau_hn_bang_chu_cai
+15,P,P,letter,pê,pee,/01/015_P.mp3,/02/015_P.mp3,file_mau_hn_bang_chu_cai
+16,Q,Q,letter,quy,cue,/01/016_Q.mp3,/02/016_Q.mp3,file_mau_hn_bang_chu_cai
+17,R,R,letter,e rờ,are,/01/017_R.mp3,/02/017_R.mp3,file_mau_hn_bang_chu_cai
+18,S,S,letter,ét xì,ess,/01/018_S.mp3,/02/018_S.mp3,file_mau_hn_bang_chu_cai
+19,T,T,letter,tê,tee,/01/019_T.mp3,/02/019_T.mp3,file_mau_hn_bang_chu_cai
+20,U,U,letter,u,you,/01/020_U.mp3,/02/020_U.mp3,file_mau_hn_bang_chu_cai
+21,V,V,letter,vê,vee,/01/021_V.mp3,/02/021_V.mp3,file_mau_hn_bang_chu_cai
+22,W,W,letter,vê kép,double you,/01/022_W.mp3,/02/022_W.mp3,do_nhom_thay
+23,X,X,letter,ích xì,ex,/01/023_X.mp3,/02/023_X.mp3,file_mau_hn_bang_chu_cai
+24,Y,Y,letter,i dài,why,/01/024_Y.mp3,/02/024_Y.mp3,file_mau_hn_bang_chu_cai
+25,D0,0,digit,không,zero,/01/025_0.mp3,/02/025_0.mp3,do_nhom_thay
+26,D1,1,digit,một,one,/01/026_1.mp3,/02/026_1.mp3,do_nhom_thay
+27,D2,2,digit,hai,two,/01/027_2.mp3,/02/027_2.mp3,do_nhom_thay
+28,D3,3,digit,ba,three,/01/028_3.mp3,/02/028_3.mp3,do_nhom_thay
+29,D4,4,digit,bốn,four,/01/029_4.mp3,/02/029_4.mp3,do_nhom_thay
+30,D5,5,digit,năm,five,/01/030_5.mp3,/02/030_5.mp3,do_nhom_thay
+31,D6,6,digit,sáu,six,/01/031_6.mp3,/02/031_6.mp3,do_nhom_thay
+32,D7,7,digit,bảy,seven,/01/032_7.mp3,/02/032_7.mp3,do_nhom_thay
+33,D8,8,digit,tám,eight,/01/033_8.mp3,/02/033_8.mp3,do_nhom_thay
+34,D9,9,digit,chín,nine,/01/034_9.mp3,/02/034_9.mp3,do_nhom_thay
+35,CONFIRM,OK,control,xác nhận,confirm,/01/035_XAC_NHAN.mp3,/02/035_XAC_NHAN.mp3,do_nhom_thay
+36,DELETE,DEL,control,xoá,delete,/01/036_XOA.mp3,/02/036_XOA.mp3,do_nhom_thay
+37,SPACE,SPACE,control,khoảng trắng,space,/01/037_KHOANG_TRANG.mp3,/02/037_KHOANG_TRANG.mp3,do_nhom_thay
+38,A_BREVE,Ă,vn_letter,á,(dùng bản vi) á,/01/038_AW.mp3,/02/038_AW.mp3,file_mau_hn_bang_chu_cai
+39,A_CIRC,Â,vn_letter,ớ,(dùng bản vi) ớ,/01/039_AA.mp3,/02/039_AA.mp3,file_mau_hn_bang_chu_cai
+40,E_CIRC,Ê,vn_letter,ê,(dùng bản vi) ê,/01/040_EE.mp3,/02/040_EE.mp3,file_mau_hn_bang_chu_cai
+41,O_CIRC,Ô,vn_letter,ô,(dùng bản vi) ô,/01/041_OO.mp3,/02/041_OO.mp3,file_mau_hn_bang_chu_cai
+42,O_HORN,Ơ,vn_letter,ơ,(dùng bản vi) ơ,/01/042_OW.mp3,/02/042_OW.mp3,file_mau_hn_bang_chu_cai
+43,U_HORN,Ư,vn_letter,ư,(dùng bản vi) ư,/01/043_UW.mp3,/02/043_UW.mp3,file_mau_hn_bang_chu_cai
+44,D_STROKE,Đ,vn_letter,đê,(dùng bản vi) đê,/01/044_DD.mp3,/02/044_DD.mp3,file_mau_hn_bang_chu_cai
+45,TONE_SAC,´,tone,dấu sắc,(dùng bản vi) dấu sắc,/01/045_DAU_SAC.mp3,/02/045_DAU_SAC.mp3,do_nhom_thay
+46,TONE_HUYEN,`,tone,dấu huyền,(dùng bản vi) dấu huyền,/01/046_DAU_HUYEN.mp3,/02/046_DAU_HUYEN.mp3,do_nhom_thay
+47,TONE_HOI,?,tone,dấu hỏi,(dùng bản vi) dấu hỏi,/01/047_DAU_HOI.mp3,/02/047_DAU_HOI.mp3,do_nhom_thay
+48,TONE_NGA,~,tone,dấu ngã,(dùng bản vi) dấu ngã,/01/048_DAU_NGA.mp3,/02/048_DAU_NGA.mp3,do_nhom_thay
+49,TONE_NANG,.,tone,dấu nặng,(dùng bản vi) dấu nặng,/01/049_DAU_NANG.mp3,/02/049_DAU_NANG.mp3,do_nhom_thay
+50,SYS_READY,,system,sẵn sàng,ready,/01/050_SAN_SANG.mp3,/02/050_SAN_SANG.mp3,do_nhom_thay
+51,SYS_ERROR,,system,không nhận ra,not recognized,/01/051_KHONG_NHAN_RA.mp3,/02/051_KHONG_NHAN_RA.mp3,do_nhom_thay

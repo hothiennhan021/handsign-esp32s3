@@ -1,0 +1,25 @@
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+.cache/
+
+# Audio pipeline outputs (tools/make_sdcard.py)
+raw/
+sdcard/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.vscode/
+# Private report material (draw.io figures, exports) - not tracked
+report_assets/
+eval_out/
+logs/
+
+# Local web dev (PC preview of the page, see app_io.c PAGE[]) - not tracked
+/web/

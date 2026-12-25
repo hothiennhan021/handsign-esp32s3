@@ -1,0 +1,52 @@
+track,key,text,method,status,dur_s,asr_recheck
+0001,A,a,isolated_ls1.6,CHECK_BY_EAR,0.28,
+0002,B,bê,isolated_ls1.6,CHECK_BY_EAR,0.17,
+0003,C,xê,isolated_ls1.6,CHECK_BY_EAR,0.26,
+0004,D,dê,isolated_ls1.6,CHECK_BY_EAR,0.23,
+0005,E,e,isolated_ls1.6,CHECK_BY_EAR,0.17,
+0006,F,ép,isolated_ls1.6,CHECK_BY_EAR,0.22,
+0007,G,giê,isolated_ls1.6,CHECK_BY_EAR,0.21,
+0008,H,hát,isolated_ls1.6,CHECK_BY_EAR,0.22,
+0009,I,i,isolated_ls1.6,CHECK_BY_EAR,0.16,
+0010,K,ca,isolated_ls1.6,CHECK_BY_EAR,0.27,
+0011,L,e lờ,isolated_ls1.6,CHECK_BY_EAR,0.43,
+0012,M,em mờ,carrier,asr_ok,0.44,tự động em mờ tiêu
+0013,N,en nờ,isolated_ls1.6,CHECK_BY_EAR,0.44,
+0014,O,o,isolated_ls1.6,CHECK_BY_EAR,0.15,
+0015,P,pê,isolated_ls1.6,CHECK_BY_EAR,0.26,
+0016,Q,quy,isolated_ls1.6,asr_ok,0.32,từ đọc quy
+0017,R,e rờ,isolated_ls1.6,CHECK_BY_EAR,0.50,
+0018,S,ét xì,isolated_ls1.6,CHECK_BY_EAR,0.46,
+0019,T,tê,isolated_ls1.6,CHECK_BY_EAR,0.27,
+0020,U,u,isolated_ls1.6,CHECK_BY_EAR,0.16,
+0021,V,vê,isolated_ls1.6,CHECK_BY_EAR,0.26,
+0022,W,vê kép,isolated_ls1.6,CHECK_BY_EAR,0.33,
+0023,X,ích xì,isolated_ls1.6,CHECK_BY_EAR,0.56,
+0024,Y,i dài,isolated_ls1.6,CHECK_BY_EAR,0.49,
+0025,D0,không,isolated_ls1.0,asr_ok,0.21,thư đọc không thiêng
+0026,D1,một,isolated_ls1.6,CHECK_BY_EAR,0.20,
+0027,D2,hai,isolated_ls1.6,asr_ok,0.24,thư đọc hai thiêu
+0028,D3,ba,isolated_ls1.6,CHECK_BY_EAR,0.24,
+0029,D4,bốn,carrier,asr_ok,0.21,tự đọc bốn
+0030,D5,năm,isolated_ls1.6,CHECK_BY_EAR,0.30,
+0031,D6,sáu,isolated_ls1.6,CHECK_BY_EAR,0.31,
+0032,D7,bảy,isolated_ls1.6,CHECK_BY_EAR,0.24,
+0033,D8,tám,carrier,asr_ok,0.21,từ đầu tám tiêu
+0034,D9,chín,carrier,asr_ok,0.23,thư đọc chín tiếng
+0035,CONFIRM,xác nhận,isolated_ls1.6,asr_ok,0.48,thư đọc xác nhận thêm
+0036,DELETE,xoá,isolated_ls1.3,asr_ok,0.37,tự đọc xoá
+0037,SPACE,khoảng trắng,isolated_ls1.3,asr_ok,0.63,tự đọc khoảng trắng thiêng
+0038,A_BREVE,á,isolated_ls1.6,CHECK_BY_EAR,0.31,
+0039,A_CIRC,ớ,isolated_ls1.6,CHECK_BY_EAR,0.28,
+0040,E_CIRC,ê,isolated_ls1.6,CHECK_BY_EAR,0.20,
+0041,O_CIRC,ô,isolated_ls1.6,CHECK_BY_EAR,0.14,
+0042,O_HORN,ơ,isolated_ls1.6,CHECK_BY_EAR,0.23,
+0043,U_HORN,ư,isolated_ls1.6,CHECK_BY_EAR,0.16,
+0044,D_STROKE,đê,isolated_ls1.6,CHECK_BY_EAR,0.21,
+0045,TONE_SAC,dấu sắc,isolated_ls1.6,CHECK_BY_EAR,0.63,
+0046,TONE_HUYEN,dấu huyền,isolated_ls1.6,asr_ok,0.55,thư đọc dấu huyền thiêu
+0047,TONE_HOI,dấu hỏi,isolated_ls1.6,CHECK_BY_EAR,0.58,
+0048,TONE_NGA,dấu ngã,isolated_ls1.6,CHECK_BY_EAR,0.59,
+0049,TONE_NANG,dấu nặng,isolated_ls1.6,CHECK_BY_EAR,0.49,
+0050,SYS_READY,sẵn sàng,stretch_v2,asr_ok,0.67,tự động sẵn sàng
+0051,SYS_ERROR,không nhận ra,isolated_ls1.6,asr_ok,0.77,thư đọc không nhận ra

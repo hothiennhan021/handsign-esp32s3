@@ -1,0 +1,36 @@
+menu "DFPlayer Hardware Test"
+
+config HWT_UART_NUM
+    int "UART port (UART0 is the log console)"
+    range 1 2
+    default 1
+
+config HWT_TX_PIN
+    int "ESP32-S3 TX -> DFPlayer RX (through 1 kOhm)"
+    range 0 48
+    default 21
+
+config HWT_RX_PIN
+    int "ESP32-S3 RX <- DFPlayer TX (-1 = not wired, query tests skipped)"
+    range -1 48
+    default 47
+
+config HWT_BUSY_PIN
+    int "DFPlayer BUSY pin (-1 = not wired, BUSY tests skipped)"
+    range -1 48
+    default 14
+
+config HWT_VOLUME
+    int "Volume (0..30)"
+    range 0 30
+    default 20
+
+config HWT_PLAY_ALL_VI
+    bool "Play every track of folder 01 (Vietnamese)"
+    default y
+
+config HWT_PLAY_ALL_EN
+    bool "Play every track of folder 02 (English)"
+    default n
+
+endmenu

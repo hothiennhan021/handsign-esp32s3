@@ -1,0 +1,35 @@
+menu "SD Audio Hardware Test"
+
+menu "microSD slot (on-board)"
+config HWT_SD_CLK
+    int "SD CLK pin"
+    default 39
+config HWT_SD_CMD
+    int "SD CMD pin"
+    default 38
+config HWT_SD_D0
+    int "SD DATA0 pin"
+    default 40
+endmenu
+
+menu "MAX98357A"
+config HWT_I2S_BCLK
+    int "BCLK pin"
+    default 42
+config HWT_I2S_WS
+    int "LRC (WS) pin"
+    default 2
+config HWT_I2S_DOUT
+    int "DIN pin"
+    default 41
+config HWT_VOLUME_PCT
+    int "Volume in percent (clips are normalized loud)"
+    range 1 100
+    default 50
+endmenu
+
+config HWT_PLAY_FOLDER_EN
+    bool "Also play folder 02 (English)"
+    default n
+
+endmenu

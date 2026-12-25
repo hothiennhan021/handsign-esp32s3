@@ -1,0 +1,30 @@
+menu "MAX98357A Hardware Test"
+
+config HWT_I2S_BCLK
+    int "BCLK pin"
+    range 0 48
+    default 42
+
+config HWT_I2S_WS
+    int "LRC (WS) pin"
+    range 0 48
+    default 2
+
+config HWT_I2S_DOUT
+    int "DIN pin (ESP32-S3 data out)"
+    range 0 48
+    default 41
+
+config HWT_SAMPLE_RATE
+    int "Sample rate (Hz)"
+    range 8000 48000
+    default 16000
+
+config HWT_VOLUME_PCT
+    int "Maximum amplitude in percent of full scale"
+    range 1 100
+    default 40
+    help
+        The MAX98357A adds 9 dB of gain with GAIN unconnected; 40 % is already loud on a 3 W speaker.
+
+endmenu
